@@ -1,0 +1,16 @@
+# Ferry Guide SEO/GEO information
+# Site: https://ferry.techpawz.com/
+
+## Site topic
+Find ferry routes, schedules, and ticket prices. Compare operators and plan island hopping with practical tips.
+
+## Main paths
+- / : Home
+- /posts/ : All posts
+- /sitemap.xml : All post URLs and modification dates
+- /index.xml : RSS feed
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
+- Posts: Article + BreadcrumbList JSON-LD
+- Default image: /og-default.jpg
